@@ -1,0 +1,18 @@
+package com.example.demo.enums;
+
+public enum Major {
+    INFORMATION_TECHNOLOGY("Công nghệ thông tin"),
+    BUSINESS_ADMINISTRATION("Quản trị kinh doanh"),
+    GRAPHIC_DESIGN("Thiết kế đồ họa"),
+    MARKETING("Marketing");
+
+    private final String displayName;
+
+    Major(String displayName) {
+        this.displayName = displayName;
+    }
+
+    public String getDisplayName() {
+        return displayName;
+    }
+}
